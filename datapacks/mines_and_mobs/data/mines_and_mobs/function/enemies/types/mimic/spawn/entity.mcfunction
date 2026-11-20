@@ -1,4 +1,5 @@
-summon slime ~ ~ ~ {NoAI:1b, Size:2, Silent:1b, Tags:["mimic"], \
+summon slime ~ ~ ~ {NoAI:1b, Size:2, Silent:1b, Tags:["mimic", "custom_enemy"], \
+    CustomName:"Mimic",\
     attributes:[{id:scale,base:0.6f}, {id:max_health, base:20f}, \
         {id:"movement_speed", base:0.5f}], \
     DeathLootTable:"", \

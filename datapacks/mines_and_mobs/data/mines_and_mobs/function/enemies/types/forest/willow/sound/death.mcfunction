@@ -1,0 +1,1 @@
+playsound minecraft:entity.ghast.scream hostile @a ~ ~ ~ 0.25 0

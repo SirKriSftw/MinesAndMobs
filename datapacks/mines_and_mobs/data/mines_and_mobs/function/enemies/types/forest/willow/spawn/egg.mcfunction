@@ -1,0 +1,1 @@
+give @s creaking_spawn_egg[custom_name=Willow]

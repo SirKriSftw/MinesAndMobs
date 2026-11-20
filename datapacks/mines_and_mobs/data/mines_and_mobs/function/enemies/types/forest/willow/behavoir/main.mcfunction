@@ -1,0 +1,2 @@
+execute as @e[type=item_display, tag=willow] at @s run function mines_and_mobs:enemies/types/forest/willow/behavoir/item_display with entity @s data
+execute as @e[type=creaking, tag=willow] at @s run function mines_and_mobs:enemies/types/forest/willow/behavoir/creaking
