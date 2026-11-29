@@ -5,6 +5,7 @@ scoreboard players set #1000 Constants 1000
 scoreboard players set #100 Constants 100
 # Y build limit
 scoreboard players set #320 Constants 320
+scoreboard players set #60 Constants 60
 scoreboard players set #20 Constants 20
 scoreboard players set #16 Constants 16
 scoreboard players set #15 Constants 15
@@ -35,6 +36,7 @@ scoreboard objectives add Seconds dummy
 scoreboard objectives add Dungeon_Timer dummy "Dungeon Timer"
 
 scoreboard objectives add isCrouching minecraft.custom:minecraft.sneak_time
+
 
 # Global IDs for Rays
 execute unless data storage mines_and_mobs:global ray_id run data modify storage mines_and_mobs:global ray_id set value 1
