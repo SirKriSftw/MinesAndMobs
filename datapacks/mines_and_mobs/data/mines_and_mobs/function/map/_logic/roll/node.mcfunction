@@ -8,7 +8,7 @@ data modify storage mines_and_mobs:map_gen node set from block ~ ~ ~ Items[1].co
 setblock ~ ~ ~ air
 
 # Apply what was rolled
-function mines_and_mobs:map/_logic/apply_node with storage mines_and_mobs:map_gen
+function mines_and_mobs:map/_logic/apply/node with storage mines_and_mobs:map_gen
 
 # Reset storage
 data remove storage mines_and_mobs:map_gen node

@@ -4,13 +4,14 @@
             "rolls": 1,
             "entries": [
                 {
+                    "weight": 3,
                     "type": "minecraft:item",
-                    "name": "minecraft:target",
+                    "name": "minecraft:oak_log",
                     "modifier": {
                         "type": "set_components",
                         "components": {
                             "minecraft:custom_data": {
-                                "mines_and_mobs:map_node": "target"
+                                "mines_and_mobs:map_node": "mines_and_mobs:forest/trap/1"
                             }
                         }
                     }

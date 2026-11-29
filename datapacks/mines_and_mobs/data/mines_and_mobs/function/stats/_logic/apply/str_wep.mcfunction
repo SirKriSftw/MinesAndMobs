@@ -5,5 +5,3 @@ $item modify entity @s weapon.mainhand {\
     ],\
     "replace":false\
 }
-
-advancement revoke @s from mines_and_mobs:stats/hold_weapon

@@ -1,1 +1,1 @@
-function mines_and_mobs:map/_logic/apply_func {func: "mines_and_mobs:map/_logic/roll_type"}
+function mines_and_mobs:map/_logic/apply/func {func: "mines_and_mobs:map/_logic/roll/type"}

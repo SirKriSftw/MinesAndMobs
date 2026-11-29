@@ -11,7 +11,7 @@
                         "type": "set_components",
                         "components": {
                             "minecraft:custom_data": {
-                                "mines_and_mobs:map_node": "mines_and_mobs:forest/basic_1"
+                                "mines_and_mobs:map_node": "mines_and_mobs:forest/basic/1"
                             }
                         }
                     }
@@ -24,7 +24,7 @@
                         "type": "set_components",
                         "components": {
                             "minecraft:custom_data": {
-                                "mines_and_mobs:map_node": "mines_and_mobs:forest/basic_2"
+                                "mines_and_mobs:map_node": "mines_and_mobs:forest/basic/2"
                             }
                         }
                     }
@@ -37,7 +37,7 @@
                         "type": "set_components",
                         "components": {
                             "minecraft:custom_data": {
-                                "mines_and_mobs:map_node": "mines_and_mobs:forest/basic_3"
+                                "mines_and_mobs:map_node": "mines_and_mobs:forest/basic/3"
                             }
                         }
                     }
@@ -50,7 +50,20 @@
                         "type": "set_components",
                         "components": {
                             "minecraft:custom_data": {
-                                "mines_and_mobs:map_node": "mines_and_mobs:forest/basic_4"
+                                "mines_and_mobs:map_node": "mines_and_mobs:forest/basic/4"
+                            }
+                        }
+                    }
+                },
+                {
+                    "weight": 3,
+                    "type": "minecraft:item",
+                    "name": "minecraft:oak_log",
+                    "modifier": {
+                        "type": "set_components",
+                        "components": {
+                            "minecraft:custom_data": {
+                                "mines_and_mobs:map_node": "mines_and_mobs:forest/basic/5"
                             }
                         }
                     }
@@ -63,7 +76,7 @@
                         "type": "set_components",
                         "components": {
                             "minecraft:custom_data": {
-                                "mines_and_mobs:map_node": "mines_and_mobs:forest/basic_rare_1"
+                                "mines_and_mobs:map_node": "mines_and_mobs:forest/basic/rare/1"                            
                             }
                         }
                     }

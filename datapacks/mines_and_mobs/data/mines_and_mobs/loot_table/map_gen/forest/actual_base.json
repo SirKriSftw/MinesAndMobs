@@ -70,14 +70,14 @@
                     }
                 },
                 {
-                    "weight": 1,                    
+                    "weight": 8,                    
                     "type": "minecraft:item",
                     "name": "minecraft:target",
                     "modifier": {
                         "type": "set_components",
                         "components": {
                             "minecraft:custom_data": {
-                                "mines_and_mobs:node_type": "target"
+                                "mines_and_mobs:node_type": "trap"
                             }
                         }
                     }

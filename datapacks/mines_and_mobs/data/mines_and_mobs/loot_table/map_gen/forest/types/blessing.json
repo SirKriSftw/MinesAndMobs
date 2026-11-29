@@ -4,13 +4,27 @@
             "rolls": 1,
             "entries": [
                 {
+                    "weight": 3,
                     "type": "minecraft:item",
-                    "name": "minecraft:white_concrete",
+                    "name": "minecraft:oak_log",
                     "modifier": {
                         "type": "set_components",
                         "components": {
                             "minecraft:custom_data": {
-                                "mines_and_mobs:map_node": "white_concrete"
+                                "mines_and_mobs:map_node": "mines_and_mobs:forest/blessing/1"
+                            }
+                        }
+                    }
+                },
+                {
+                    "weight": 3,
+                    "type": "minecraft:item",
+                    "name": "minecraft:oak_log",
+                    "modifier": {
+                        "type": "set_components",
+                        "components": {
+                            "minecraft:custom_data": {
+                                "mines_and_mobs:map_node": "mines_and_mobs:forest/blessing/2"
                             }
                         }
                     }

@@ -1,1 +1,1 @@
-function mines_and_mobs:map/_logic/apply_func {func: "mines_and_mobs:map/gen/clear/run"}
+function mines_and_mobs:map/_logic/apply/func {func: "mines_and_mobs:map/gen/clear/run"}

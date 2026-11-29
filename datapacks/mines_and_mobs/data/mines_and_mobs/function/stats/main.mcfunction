@@ -5,3 +5,5 @@ execute as @a[predicate=mines_and_mobs:hold_weapon] run function mines_and_mobs:
 execute as @a[predicate=mines_and_mobs:hold_weapon] run function mines_and_mobs:stats/_logic/upgrade/dex_wep
 
 execute as @a[tag=reloading] run function mines_and_mobs:stats/_reload/tick
+
+function mines_and_mobs:stats/display_stats
