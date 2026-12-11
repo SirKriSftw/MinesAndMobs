@@ -32,6 +32,8 @@ $scoreboard players set _y Math $(y)
 execute store result storage mines_and_mobs:math cord.x float 1 run scoreboard players get _x Math
 execute store result storage mines_and_mobs:math cord.y float 1 run scoreboard players get _y Math
 execute store result storage mines_and_mobs:math cord.z float 1 run scoreboard players get _z Math
+$data modify storage mines_and_mobs:math cord.row set value $(curr_row)
+$data modify storage mines_and_mobs:math cord.col set value $(curr_col) 
 
 # Reset current col/rows (was *16 earlier)
 $scoreboard players set _c_rows Math $(curr_row)

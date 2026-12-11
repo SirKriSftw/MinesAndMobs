@@ -6,4 +6,4 @@ function mines_and_mobs:map/_logic/apply/func {func: "mines_and_mobs:map/_logic/
 
 # Clean up
 tag @e[type=armor_stand, tag=map_node] remove map_node_set
-data remove storage mines_and_mobs:map_gen initialNodes
+data remove storage mines_and_mobs:map_gen initialFunctions
