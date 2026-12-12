@@ -1,9 +1,10 @@
 data remove storage mines_and_mobs:class class
 $execute if entity @s[tag=$(name)] run return 0
 clear @s #mines_and_mobs:armor
+clear @s #mines_and_mobs:weapons
 
 # Chestplate
-$execute unless score _showSkin GameOptions matches 1 run item replace entity @s armor.chest with minecraft:leather_chestplate[ \
+$item replace entity @s armor.chest with minecraft:leather_chestplate[ \
   minecraft:enchantment_glint_override=false, \
   minecraft:enchantments={"minecraft:binding_curse": 1}, \
   minecraft:tooltip_display={hidden_components:["enchantments"]}, \
@@ -14,7 +15,7 @@ $execute unless score _showSkin GameOptions matches 1 run item replace entity @s
 ]
 
 # Leggings
-$execute unless score _showSkin GameOptions matches 1 run item replace entity @s armor.legs with minecraft:leather_leggings[ \
+$item replace entity @s armor.legs with minecraft:leather_leggings[ \
   minecraft:enchantment_glint_override=false, \
   minecraft:enchantments={"minecraft:binding_curse": 1}, \
   minecraft:tooltip_display={hidden_components:["enchantments"]}, \
@@ -25,7 +26,7 @@ $execute unless score _showSkin GameOptions matches 1 run item replace entity @s
 ]
 
 # Boots
-$execute unless score _showSkin GameOptions matches 1 run item replace entity @s armor.feet with minecraft:leather_boots[ \
+$item replace entity @s armor.feet with minecraft:leather_boots[ \
   minecraft:enchantment_glint_override=false, \
   minecraft:enchantments={"minecraft:binding_curse": 1}, \
   minecraft:tooltip_display={hidden_components:["enchantments"]}, \

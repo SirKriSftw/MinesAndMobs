@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:equippable": {
+      "slot": "feet",
+      "equip_sound": "minecraft:item.armor.equip_leather",
+      "asset_id": "minecraft:leather"
+    }
+  }
+}

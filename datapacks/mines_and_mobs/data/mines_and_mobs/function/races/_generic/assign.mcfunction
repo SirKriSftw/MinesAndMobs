@@ -3,8 +3,7 @@ data modify storage mines_and_mobs:race race set from storage mines_and_mobs:def
 
 data modify storage mines_and_mobs:race race merge from storage mines_and_mobs:race args
 
-execute if score _showSkin GameOptions matches 0 run data modify storage mines_and_mobs:race race merge value {item:"minecraft:player_head"}
-execute if score _showSkin GameOptions matches 1 run data modify storage mines_and_mobs:race race merge value {item:"minecraft:stone_button"}
+data modify storage mines_and_mobs:race race merge value {item:"minecraft:player_head"}
 
 function mines_and_mobs:races/_generic/do_assign with storage mines_and_mobs:race race
 

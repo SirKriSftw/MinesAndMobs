@@ -1,0 +1,18 @@
+{
+    "type": "minecraft:sequence",
+    "functions": [
+        {
+            "type": "set_components",
+            "components": {
+                "minecraft:equippable": {
+                    "slot": "head",
+                    "asset_id": "hide"
+                }
+            }
+        },
+        {
+            "type": "set_item",
+            "item": "minecraft:light_gray_stained_glass_pane"
+        }
+    ]
+}

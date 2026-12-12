@@ -1,0 +1,9 @@
+{
+    "type": "minecraft:set_components",
+    "components": {
+        "minecraft:equippable": {
+            "slot": "chest",
+            "asset_id": "hide"
+        }
+    }
+}

@@ -4,7 +4,7 @@
             "rolls": 1,
             "entries": [
                 {
-                    "weight": 3,
+                    "weight": 999,
                     "type": "minecraft:item",
                     "name": "minecraft:stone",
                     "modifier": {
@@ -12,6 +12,19 @@
                         "components": {
                             "minecraft:custom_data": {
                                 "mines_and_mobs:map_node": "mines_and_mobs:forest/edge/1"
+                            }
+                        }
+                    }
+                },
+                {
+                    "weight": 1,
+                    "type": "minecraft:item",
+                    "name": "minecraft:stone",
+                    "modifier": {
+                        "type": "set_components",
+                        "components": {
+                            "minecraft:custom_data": {
+                                "mines_and_mobs:map_node": "mines_and_mobs:forest/edge/2"
                             }
                         }
                     }

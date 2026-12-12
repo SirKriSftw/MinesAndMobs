@@ -1,0 +1,12 @@
+{
+    "values": [
+        "#mines_and_mobs:bow",
+        "#mines_and_mobs:wands",
+        "#minecraft:swords",
+        "#minecraft:axes",
+        "#minecraft:spears",
+        "#minecraft:hoes",
+        "minecraft:trident",
+        "minecraft:mace"
+    ]
+}

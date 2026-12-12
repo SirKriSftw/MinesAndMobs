@@ -1,0 +1,15 @@
+{
+    "type": "minecraft:sequence",
+    "functions": [
+        {
+            "type": "set_components",
+            "components": {
+                "!minecraft:equippable": {}
+            }
+        },
+        {
+            "type": "set_item",
+            "item": "minecraft:player_head"
+        }
+    ]
+}
