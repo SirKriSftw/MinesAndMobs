@@ -1,0 +1,22 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "weight": 3,
+                    "type": "minecraft:item",
+                    "name": "minecraft:stone",
+                    "modifier": {
+                        "type": "set_components",
+                        "components": {
+                            "minecraft:custom_data": {
+                                "mines_and_mobs:map_node": "mines_and_mobs:forest/edge/1"
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

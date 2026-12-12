@@ -1,2 +1,2 @@
 execute as @e[type=armor_stand, tag=map_node, tag=!map_node_set, tag=!map_processing, tag=!edge, limit=1, sort=random, nbt={data:{col:1}}] at @s \
-    run function mines_and_mobs:map/_logic/area/set_node {node: "mines_and_mobs:forest/enter"}
+    run function mines_and_mobs:map/areas/forest/nodes/1_enter
