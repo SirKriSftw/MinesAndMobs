@@ -1,3 +1,4 @@
+execute in mines_and_mobs:dungeon run function mines_and_mobs:map/grid/start {x:0, y:0, z:0, rows:15, cols:15}
 # Get number of init functions to iterate through
 execute store result score #Func_len Math run data get storage mines_and_mobs:map_gen initialFunctions
 

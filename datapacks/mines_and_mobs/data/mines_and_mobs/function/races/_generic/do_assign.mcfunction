@@ -1,4 +1,5 @@
-$execute if entity @s[tag=$(name)] run return 0
+# If already race exit early
+$execute if entity @s[tag=$(name)] run return fail
 
 $item replace entity @s armor.head with $(item)[ \
   minecraft:custom_name=[{"text":"$(display_name)","italic":false,"color":"$(hex_color)"}], \
@@ -17,5 +18,8 @@ $item replace entity @s armor.head with $(item)[ \
   minecraft:profile=$(profile) \
 ]
 
-function mines_and_mobs:races/clear_tags
+function mines_and_mobs:races/_clear/race
+
 $tag @s add $(name)
+tag @s add needsStats
+function mines_and_mobs:player/apply/stats/race

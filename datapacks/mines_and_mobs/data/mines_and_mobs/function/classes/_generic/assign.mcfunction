@@ -1,5 +1,6 @@
 data remove storage mines_and_mobs:class class
-$execute if entity @s[tag=$(name)] run return 0
+# If already assigned this class, exit early
+$execute if entity @s[tag=$(name)] run return fail
 clear @s #mines_and_mobs:armor
 clear @s #mines_and_mobs:weapons
 
@@ -37,9 +38,11 @@ $item replace entity @s armor.feet with minecraft:leather_boots[ \
 ]
 
 # Logic
-$execute unless entity @s[tag=$(name)] run function mines_and_mobs:classes/$(name)/weapon
-function mines_and_mobs:classes/clear_tags
+$function mines_and_mobs:classes/$(name)/weapon
+function mines_and_mobs:classes/_clear/class
+
 $tag @s add $(name)
+
 execute if entity @s[predicate=mines_and_mobs:uses_arrows] run give @s arrow
 
-function mines_and_mobs:stats/apply_all
+function mines_and_mobs:player/apply/stats/class

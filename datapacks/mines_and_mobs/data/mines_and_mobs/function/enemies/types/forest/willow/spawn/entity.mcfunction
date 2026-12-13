@@ -1,4 +1,4 @@
-summon creaking ~ ~ ~ {NoAI:1b, Silent:1b, Tags:["willow", "custom_enemy", "enemy"], \
+summon creaking ~ ~ ~ {NoAI:0b, Silent:1b, Tags:["willow", "custom_enemy", "enemy"], \
     CustomName:"Willow",\
     attributes:[{id:max_health, base:20f}, \
         {id:"movement_speed", base:0.5f}], \
