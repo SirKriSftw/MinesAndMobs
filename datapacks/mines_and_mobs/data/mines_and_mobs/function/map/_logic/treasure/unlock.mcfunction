@@ -1,5 +1,5 @@
 # Take key (unless chest is already unlocked)
-execute if data block ~ ~2 ~ lock run \
+execute if data block ~ ~2 ~ lock.components run \
     clear @p minecraft:trial_key[minecraft:custom_data={treasure_key:1b}] 1
 
 # Unlock chest

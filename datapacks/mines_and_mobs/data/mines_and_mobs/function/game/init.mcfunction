@@ -19,8 +19,9 @@ scoreboard objectives add GameStates dummy "Game States"
 # 0) In Lobby
 # 1) Starting
 # 2) In Town
-# 3) In Dungeon
-# 4) Resetting
+# 3) Generating Dungeon
+# 4) In Dungeon
+# 5) Resetting Game
 scoreboard objectives add GameOptions dummy "Game Options"
 
 scoreboard objectives add RayCast dummy "Ray Cast"

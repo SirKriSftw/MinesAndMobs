@@ -1,5 +1,5 @@
 # Return early if not in correct game state
-execute unless score _state GameStates matches 3 run return fail
+execute unless score _state GameStates matches 4 run return fail
 
 $scoreboard players set #temp Math $(frequency)
 execute store result score #temp2 Math run scoreboard players get _total_ticks Dungeon_Timer

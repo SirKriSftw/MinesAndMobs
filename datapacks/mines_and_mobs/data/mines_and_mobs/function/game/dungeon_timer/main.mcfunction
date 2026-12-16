@@ -1,7 +1,7 @@
 # (3) game state == in dungeon
 # Remove timer bossbar if not in dungeon
-execute unless score _state GameStates matches 3 run bossbar set mines_and_mobs:dungeon_timer players
-execute unless score _state GameStates matches 3 run return fail
+execute unless score _state GameStates matches 4 run bossbar set mines_and_mobs:dungeon_timer players
+execute unless score _state GameStates matches 4 run return fail
 
 # Every game tick +1
 scoreboard players add _total_ticks Dungeon_Timer 1

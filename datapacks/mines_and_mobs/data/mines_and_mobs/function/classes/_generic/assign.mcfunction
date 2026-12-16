@@ -39,6 +39,7 @@ $item replace entity @s armor.feet with minecraft:leather_boots[ \
 
 # Logic
 $function mines_and_mobs:classes/$(name)/weapon
+
 function mines_and_mobs:classes/_clear/class
 
 $tag @s add $(name)
