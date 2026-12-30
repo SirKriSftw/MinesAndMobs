@@ -11,4 +11,3 @@ data modify storage mines_and_mobs:map_gen biome set value "jungle"
 # call a 'type function' that will increment score and then roll from its pool
 # IF score >= max then reroll this node
 scoreboard players set Max_Treasure Map_Generation 1
-

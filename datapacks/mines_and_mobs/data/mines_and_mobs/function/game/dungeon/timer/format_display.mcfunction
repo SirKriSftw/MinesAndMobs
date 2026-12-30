@@ -11,6 +11,6 @@ data modify storage mines_and_mobs:dungeon_timer timer.hours set value "{score:{
 execute if score _hours Dungeon_Timer matches ..9 run \
     data modify storage mines_and_mobs:dungeon_timer timer.hours set value "{text:\"0\"},{score:{name:\"_hours\", objective:\"Dungeon_Timer\"}}"
 
-function mines_and_mobs:game/dungeon_timer/update_display with storage mines_and_mobs:dungeon_timer timer
+function mines_and_mobs:game/dungeon/timer/update_display with storage mines_and_mobs:dungeon_timer timer
 
 data remove storage mines_and_mobs:dungeon_timer timer

@@ -1,0 +1,11 @@
+{
+	"criteria": { 
+		"entered": {
+			"trigger": "minecraft:changed_dimension",
+			"conditions": { 
+				"to": "mines_and_mobs:town"
+			}
+		}
+	},
+	"rewards": { "function": "mines_and_mobs:game/enter/town" }
+}

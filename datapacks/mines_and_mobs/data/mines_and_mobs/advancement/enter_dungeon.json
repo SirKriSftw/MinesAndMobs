@@ -1,0 +1,11 @@
+{
+	"criteria": { 
+		"entered": {
+			"trigger": "minecraft:changed_dimension",
+			"conditions": { 
+				"to": "mines_and_mobs:dungeon"
+			}
+		}
+	},
+	"rewards": { "function": "mines_and_mobs:game/dungeon/gen/build/0" }
+}

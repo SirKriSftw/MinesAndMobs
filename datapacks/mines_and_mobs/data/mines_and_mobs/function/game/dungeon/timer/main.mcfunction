@@ -11,7 +11,7 @@ scoreboard players add _ticks Dungeon_Timer 1
 execute unless score _ticks Dungeon_Timer matches 20 run return fail
 
 # Bossbar dungeon timer (updates once a second)
-function mines_and_mobs:game/dungeon_timer/format_display
+function mines_and_mobs:game/dungeon/timer/format_display
 
 # Every 20 ticks == 1 second
 scoreboard players add _seconds Dungeon_Timer 1
