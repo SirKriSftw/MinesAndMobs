@@ -46,4 +46,4 @@ $tag @s add $(name)
 
 execute if entity @s[predicate=mines_and_mobs:uses_arrows] run give @s arrow
 
-function mines_and_mobs:player/apply/stats/class
+function mines_and_mobs:player/apply/stats/all

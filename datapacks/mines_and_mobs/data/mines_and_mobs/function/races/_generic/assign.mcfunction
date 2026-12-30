@@ -18,5 +18,5 @@ data remove storage mines_and_mobs:race args
 data remove storage mines_and_mobs:race race
 
 # If do_assign early returned dont need to reapply stats, else apply stats
-execute if entity @s[tag=needsStats] run function mines_and_mobs:player/apply/stats/race
+execute if entity @s[tag=needsStats] run function mines_and_mobs:player/apply/stats/all
 tag @s remove needsStats

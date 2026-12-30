@@ -22,4 +22,4 @@ function mines_and_mobs:races/_clear/race
 
 $tag @s add $(name)
 tag @s add needsStats
-function mines_and_mobs:player/apply/stats/race
+function mines_and_mobs:player/apply/stats/all
